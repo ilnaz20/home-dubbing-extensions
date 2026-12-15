@@ -1,0 +1,24 @@
+[Unit]
+Description=Home video dubbing API
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/home-dubbing
+EnvironmentFile=/opt/home-dubbing/service.env
+Environment=PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 OMP_NUM_THREADS=2
+Environment=PATH=/opt/home-dubbing/venv/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/opt/home-dubbing/venv/bin/python /opt/home-dubbing/api.py
+Restart=on-failure
+MemoryMax=2300M
+CPUQuota=200%
+Nice=8
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+RestrictSUIDSGID=yes
+
+[Install]
+WantedBy=multi-user.target

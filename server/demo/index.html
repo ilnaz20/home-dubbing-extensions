@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домашняя озвучка</title>
+<style>
+body{font:17px system-ui;background:#f4f8f6;color:#172c33;margin:0;padding:32px 18px}
+main{max-width:660px;margin:auto} h1{font-size:clamp(28px,6vw,46px);margin:0 0 12px}
+video{width:100%;border-radius:14px;background:#172b32}
+button{font:inherit;padding:9px;border-radius:8px;border:1px solid #879e9c}
+button{color:white;background:#155e63;cursor:pointer}
+#prepare{margin-top:16px} #status{min-height:1em}
+</style>
+<main>
+<h1>Домашняя озвучка</h1>
+<p>Короткий пример перевода с английского на русский.</p>
+<video controls playsinline preload="auto" src="demo/video.mp4"></video>
+<button id="prepare">Подключить русскую дорожку</button>
+<p id="status" role="status" aria-live="polite"></p>
+</main>
+<script src="demo/player.js"></script>
+<script src="demo/demo.js"></script>
+</html>

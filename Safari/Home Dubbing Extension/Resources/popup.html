@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Домашняя озвучка</title>
+<style>
+  body{margin:0;padding:16px;width:310px;font:14px system-ui;color:#172c33;background:#f4f8f6}
+  h1{font-size:19px;margin:0 0 12px}
+  label,input,select{display:block;width:100%;margin:5px 0 10px;box-sizing:border-box}
+  input,select,button{padding:7px;border:1px solid #9db4b1;border-radius:6px}
+  button{font:600 13px system-ui;background:#155e63;color:#fff;cursor:pointer;margin:3px 4px 3px 0}
+  button:disabled{opacity:.55}
+  #status{min-height:20px;margin:8px 0 0;overflow-wrap:anywhere}
+</style>
+<h1>Домашняя озвучка</h1>
+<label>Адрес API<input id="api" type="url" value="https://ai.iloveputinnnn.ru/home-dubbing" autocomplete="off"></label>
+<label>Токен<input id="token" type="password" autocomplete="off"></label>
+<label>Голос<select id="voice"><option value="xenia">Ксения</option><option value="eugene">Евгений</option></select></label>
+<label>Файл видео или аудио<input id="file" type="file" accept=".mp4,.mov,.webm,.mkv,.wav,.mp3,.m4a"></label>
+<button id="prepare">Перевести</button>
+<button id="attach">Подключить дорожку</button>
+<button id="demo">Открыть демо</button>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="player.js"></script>
+<script src="popup.js"></script>
+</html>
